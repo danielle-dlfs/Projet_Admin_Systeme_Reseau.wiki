@@ -2,18 +2,18 @@
 ## Première étape
 Avant de commencer, il est important de mettre en place les outils utile à la réalisation du projet.
 Il faut (entre autre) :
-- [ ] Créer un repo Github (héberger les fichier de configuration)
-- [ ] Créer un Wiki et penser à sa structure
-- [ ] Convenir du moyen de communication du groupe
-- [ ] Etablir une "**charte de collaboration**" : Implication, présence aux rendez-vous, respect des échéances, efficacité,..)
-- [ ] Décider du support de rédaction du rapport (LatEx, Office, Google Docs,..)
+- [x] Créer un repo Github (héberger les fichier de configuration)
+- [x] Créer un Wiki et penser à sa structure
+- [x] Convenir du moyen de communication du groupe
+- [x] Etablir une "**charte de collaboration**" : Implication, présence aux rendez-vous, respect des échéances, efficacité,..)
+- [x] Décider du support de rédaction du rapport (LatEx, Office, Google Docs,..)
 - [ ] Répartir les responsabilité
-  - [ ] Désigner un responsable par délivrables, par service, ... (Le responsable ne doit pas produire seul, mais c'est lui qui doit s'assurer que chacun réalise ce à quoi il s'est engagé et que les consignes sont respectée et que les délais sont respectés)
+- [ ] Désigner un responsable par délivrables, par service, ... (Le responsable ne doit pas produire seul, mais c'est lui qui doit s'assurer que chacun réalise ce à quoi il s'est engagé et que les consignes sont respectée et que les délais sont respectés)
 
 ## Délivrables attendus
 ### A la fin de cette mission de **deux semaines**, il faut :
 1. Faire une courte démo au professeur pour montrer ce qui est implémentée.
-2. Remmetre un petit rapport au format PDF à destination du client, reformulant ses besoins et en justifiant la solution proposée (choix logiciels et des options de configuration)
+2. Remettre un petit rapport au format PDF à destination du client, reformulant ses besoins et en justifiant la solution proposée (choix logiciels et des options de configuration)
 3. Avoirs mis sur GitHub les fichiers de configurations (commenté !) nécéssaire pour déployer facilement le réseau sur un ou plusieurs VPS supportant Docker (Dockerfile et fichier de config spécifique aux services)
 4. (Facultatif) Avoir mis sur DockerHub les images spécifiques que vous auriez éventuellement développés)
 5. Avoir documenté la procédure d'installation (et toute informations intéréssante) sur le Wiki du repo
