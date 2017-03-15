@@ -1,4 +1,4 @@
-#Bienvenue sur le wiki !
+# Bienvenue sur le wiki !
 
 Vous trouverez ci-joint:
 
