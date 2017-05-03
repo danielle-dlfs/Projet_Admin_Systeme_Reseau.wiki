@@ -1,4 +1,4 @@
-# Mission 2 
+# Mission 2 : Mise en place d'une infrastructure Mail
 
 ## Cahier des charges
 L’entreprise disposant d’un nom de domaine, souhaite proposer une boîte mail à l’ensemble de ses employés. Chaque employé doit donc disposer d’une adresse mail type nom.prenom@<domaine>. En plus de cela, l’entreprise souhaite également créer des adresses mail de service génériques (contact@<domaine>, b2b@<domaine> par exemple), qui seront redirigées au besoin vers le ou les employés responsables du service en question.  
