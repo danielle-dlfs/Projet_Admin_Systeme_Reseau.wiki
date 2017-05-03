@@ -16,8 +16,8 @@ Un cahier des charges à été conçus par WT et le consultant. Ce dernier nous 
 - [ ] Mission 2: Mail (18 avril 2017)  
 - [ ] Mission 3: Voip (2 mai 2017)  
 
-# Les collaborateurs du groupe 15
+# Les collaborateurs du groupe n°15
 
-Delfosse Danielle
-Hulsen Sorn
-Vanderdonck Nathan
+Delfosse Danielle  
+Hulsen Sorn  
+Vanderdonck Nathan  
