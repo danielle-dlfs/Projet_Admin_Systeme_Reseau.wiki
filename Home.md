@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki !
+# Bienvenue sur le wiki du groupe 15
 
 # Projet 
 
@@ -12,12 +12,6 @@ Un cahier des charges à été conçus par WT et le consultant. Ce dernier nous 
 
 # Etapes
 
-- [ ] Mission 1: Web & DNS (14 mars 2017)  
-- [ ] Mission 2: Mail (18 avril 2017)  
-- [ ] Mission 3: Voip (2 mai 2017)  
-
-# Les collaborateurs du groupe n°15
-
-Delfosse Danielle  
-Hulsen Sorn  
-Vanderdonck Nathan  
+- [ ] [Mission 1](https://github.com/danielle-dlfs/Projet_Admin_Systeme_Reseau/wiki/Consigne-de-la-mission-1): Web & DNS (14 mars 2017)  
+- [ ] [Mission 2](https://github.com/danielle-dlfs/Projet_Admin_Systeme_Reseau/wiki/Consigne-de-la-mission-2): Mail (18 avril 2017)  
+- [ ] [Mission 3](https://github.com/danielle-dlfs/Projet_Admin_Systeme_Reseau/wiki/Consigne-de-la-mission-3): Voip (2 mai 2017)  
