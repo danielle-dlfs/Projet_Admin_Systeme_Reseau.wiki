@@ -18,6 +18,6 @@ Un cahier des charges à été conçus par WT et le consultant. Ce dernier nous 
 
 # Les VPS d'OVH
 
-Adresse de Sorn : 79.137.39.21
-Adresse de Nathan : 79.137.38.228
-Adresse de Danielle : 79.137.39.32 
+Adresse de Sorn : 79.137.39.21  
+Adresse de Nathan : 79.137.38.228  
+Adresse de Danielle : 79.137.39.32  
