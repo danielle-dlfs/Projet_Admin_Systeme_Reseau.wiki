@@ -68,6 +68,7 @@ intranet   IN    A    79.137.39.21
 Dernière étape : rechargement du container 
 <pre><code>sudo docker restart bind9</code></pre>
 
+NB : envoyer le glue record par mail pour la finalisation du serveur DNS   
 ## Verification 
 
 Pour verifier que tout soit correctement configurer, voici une liste non-exhaustive de commande à exécuter : 
