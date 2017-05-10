@@ -70,13 +70,18 @@ Dernière étape : rechargement du container
 
 ## Verification 
 
-Pour verifier que tout soit correctement configurer, voici une liste de commande à executer : 
-``
-``
-``
-``
-``
-``
+Pour verifier que tout soit correctement configurer, voici une liste non-exhaustive de commande à exécuter : 
+`docker logs bind9`
+`dig www.wt15.ephec-ti.be`
+`docker restart bind9`
+`dig @172.17.0.2 ns.wt15.ephec-ti.be`
+`dig @ns12.ovh.net -t NS wt15.ephec-ti.be`
+`dig -t NS wt15.ephec-ti.be`
+
+ 
+ 
+ 
+ 
 
 
 
