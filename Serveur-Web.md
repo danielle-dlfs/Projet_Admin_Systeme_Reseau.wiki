@@ -20,11 +20,9 @@ worker_processes  1;
 error_log  /var/log/nginx/error.log warn;
 pid        /var/run/nginx.pid;
 
-
 events {
     worker_connections  1024;
 }
-
 
 http {
     include       /etc/nginx/mime.types;
@@ -46,8 +44,8 @@ http {
     include /etc/nginx/conf.d/*.conf;
 }</code></pre>
   
-Le serveur web nécessitait trois sites : un site de base, un site commercial et un intranet. Chacun de ses sites on eu leur propre fichier de configuration, placés dans un dossier > conf.d  
-> www.conf  
+Le serveur web nécessitait trois sites : un site de base, un site commercial et un intranet. Chacun de ses sites on eu leur propre fichier de configuration, placés dans un dossier <pre>conf.d</pre>  
+<pre><code>www.conf</code></pre>  
 <pre><code>server {
     listen 80;
     server_name  wt15.ephec-ti.be www.wt15.ephec-ti.be;
