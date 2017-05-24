@@ -44,8 +44,8 @@ http {
     include /etc/nginx/conf.d/*.conf;
 }</code></pre>
   
-Le serveur web nécessitait trois sites : un site de base, un site commercial et un intranet. Chacun de ses sites on eu leur propre fichier de configuration, placés dans un dossier <pre>conf.d</pre>  
-<pre><code>www.conf</code></pre>  
+Le serveur web nécessitait trois sites : un site de base, un site commercial et un intranet. Chacun de ses sites on eu leur propre fichier de configuration, placés dans un dossier "conf.d". Les sites eux même sont placés dans un dossier "sites".  
+> www.conf : 
 <pre><code>server {
     listen 80;
     server_name  wt15.ephec-ti.be www.wt15.ephec-ti.be;
@@ -65,7 +65,7 @@ Le serveur web nécessitait trois sites : un site de base, un site commercial et
     }
 }</code></pre>
   
-> b2b.conf  
+> b2b.conf :  
 <pre><code>server {
     listen 80;
     server_name  b2b.wt15.ephec-ti.be;
@@ -87,3 +87,26 @@ Le serveur web nécessitait trois sites : un site de base, un site commercial et
     }
 
 }</code></pre>
+  
+Remarquez la fin de la configuration :  
+<pre>location ~ \.php$ {
+        root           /var/www/html;
+        fastcgi_pass   172.17.0.2:9000;
+        fastcgi_index  index.php;
+        fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        include        fastcgi_params;
+    }</pre>
+  
+Le site b2b est un site réalisé en PHP réagissant avec une base de données. Nous avons donc ajouté un conteneur basé sur l'image php:fpm .
+  
+> docker pull php:fpm
+  
+La configuration plus haut fait simplement référence à l'adresse IP du conteneur Nginx (172.17.0.2) et lui disant quel fichier ouvrir (index.php). Les informations sur les adresses IP des conteneurs ont été trouvées avec la commande
+  
+> docker network inspect bridge
+  
+Nous avons également téléchargé une image pour la base de données. Nous nous sommes, encore une fois, basé sur l'image officielle : 
+  
+> docker pull mysql/mysql-server
+  
+
