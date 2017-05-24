@@ -109,4 +109,21 @@ Nous avons également téléchargé une image pour la base de données. Nous nou
   
 > docker pull mysql/mysql-server
   
+Il ne nous reste plus qu'à créer une base de données : 
+  
+<pre>
+#Creation de la table avec des valeurs aleatoires
+CREATE DATABASE woody_toys;
+USE woody_toys;
+CREATE TABLE objets (id CHAR(4), nom VARCHAR(20));
+INSERT INTO objets VALUES
+        ('0001', 'Bouteille'),
+        ('0002', 'Cerceau'),
+        ('0003', 'canard')
+;
 
+#Creation d'un utilisateur avec les droits de SELECT sur la table OBJETS
+CREATE USER 'fpm'@'172.17.0.4' IDENTIFIED BY '********';
+GRANT SELECT ON objets TO 'fpm'@'172.17.0.4';
+</pre>
+  
