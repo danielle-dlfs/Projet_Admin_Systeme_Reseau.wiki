@@ -46,5 +46,46 @@ http {
     include /etc/nginx/conf.d/*.conf;
 }</code></pre>
   
+Le serveur web nécessitait trois sites : un site de base, un site commercial et un intranet. Chacun de ses sites on eu leur propre fichier de configuration, placés dans un dossier > conf.d  
+> www.conf  
+<pre><code>server {
+    listen 80;
+    server_name  wt15.ephec-ti.be www.wt15.ephec-ti.be;
 
- 
+    root /usr/share/nginx/www;
+    index index.html;
+
+    error_page 500 502 503 504  /50x.html;
+    location = /50x.html {
+        root /usr/share/nginx/html;
+    }
+
+    location ~ /\. {
+        deny all;
+    access_log off;
+    log_not_found off;
+    }
+}</code></pre>
+  
+> b2b.conf  
+<pre><code>server {
+    listen 80;
+    server_name  b2b.wt15.ephec-ti.be;
+
+    root /usr/share/nginx/b2b;
+    index index.php;
+
+    error_page 500 502 503 504  /50x.html;
+    location = /50x.html {
+        root /usr/share/nginx/html;
+    }
+
+    location ~ \.php$ {
+        root           /var/www/html;
+        fastcgi_pass   172.17.0.2:9000;
+        fastcgi_index  index.php;
+        fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        include        fastcgi_params;
+    }
+
+}</code></pre>
