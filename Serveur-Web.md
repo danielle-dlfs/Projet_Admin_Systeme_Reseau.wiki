@@ -14,7 +14,7 @@ Pour accéder à notre conteneur, il suffit de taper la commande suivante :
 > `sudo docker exec -ti nginx bash`  
   
 Nginx comprend un fichier nommé "nginx.conf". La version de base, c'est à dire celle obtenue avec l'image officielle de Nginx, nous convient dans le cadre de cet exercice.  
-user  nginx;
+<pre><code>user  nginx;
 worker_processes  1;
 
 error_log  /var/log/nginx/error.log warn;
@@ -44,5 +44,7 @@ http {
     #gzip  on;
 
     include /etc/nginx/conf.d/*.conf;
-}
+}</code></pre>
+  
+
  
